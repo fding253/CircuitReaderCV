@@ -1,2 +1,2 @@
 # CircuitReaderCV
-Train CV model to read hand-drawn circuit diagrams
+Train model to read hand-drawn circuit diagrams
